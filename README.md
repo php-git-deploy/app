@@ -74,7 +74,7 @@ as trustworthy as this repository and GitHub's transport.
 
 ## Releases
 
-Cut from the private source repo with `scripts/release.sh`: build from a clean
+Cut from the private source repo with `bin/release`: build from a clean
 checkout, sign `checksums.txt` with the offline key using `openssl`, then publish
 with `gh release create`. Signing never runs in CI. Each release's notes record
 the `build` id and the source commit.
@@ -83,6 +83,5 @@ the `build` id and the source commit.
 
 PHP Git Deploy is proprietary software, © 2025–2026 Jakub Pelák — see
 [`LICENSE`](LICENSE). End-user rights are governed by the EULA at
-<https://www.php-git-deploy.com/terms> (forthcoming). Bundled third-party
-components keep their own licenses — see
-[`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
+<https://www.php-git-deploy.com/terms>. Bundled third-party components keep
+their own licenses — see [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
